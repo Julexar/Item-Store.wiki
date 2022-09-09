@@ -8,6 +8,8 @@ Here you can find all Types of Items available in the Item Store. Make sure to u
 
 > `Potion` - Creates a list of Potions
 
+> `Misc` - Creates a list of Miscellaneous Items
+
 > `Mundane` - Creates a list of Mundane Items
 
 > `Random` - Creates a random list of the above listed items.
