@@ -20,3 +20,9 @@ For a more in-depth List, see the official [Wiki](https://wiki.roll20.net/D%26D_
 | {Skill}:Advantage    | Gives Advantage on a Skill Check       |
 | {Skill}:Disadvantage | Gives Disadvantage on a Skill Check    |
 | AC +x                | Adds x to AC (AC: X also works)        |
+
+***
+
+You can string multiple Modifiers together like this:
+
+`Damage: 1d4, Damage Type: piercing, Range: 5 ft, Melee Attacks +1, Melee Damage +1`
